@@ -6,6 +6,18 @@ La colección de recetas, una mezcla heterogénea de elementos o ingredientes. C
 receta es Markdown simple pensado para leerse en GitHub: sin paso de compilación
 ni aplicación.
 
+## Recetas
+
+| Receta | Qué es |
+| --- | --- |
+| [Aileen's Hummus](recipes/aileen-hummus/recipe-spanish.md) | Hummus cremoso con tahini, limón, ajo y pimentón. |
+| [Alicia's Banana Bread](recipes/alicia-banana-bread/recipe.md) | Pan de plátano con canela y nuez moscada. |
+| [Butternut Squash Stuffed Shells](recipes/butternut-squash-stuffed-shells/recipe-spanish.md) | Conchas jumbo con calabaza asada, ricotta y salsa de parmesano. |
+| [Carne Asada](recipes/carne-asada/recipe-spanish.md) | Carne a la parrilla con arroz de cilantro, pico de piña y guacamole. |
+| [Friyay Pizza](recipes/friyay-pizza/recipe-spanish.md) | Masa mezclada a mano para una pizza de 12 pulgadas. |
+| [Taco Casserole](recipes/taco-casserole/recipe-spanish.md) | Pollo, pimientos y frijoles negros con totopos y queso. |
+| [Tater Brick Bites](recipes/tater-brick-bites/recipe-spanish.md) | Papas crujientes con mantequilla cajún y salsa dulce y ácida. |
+
 ## Estructura
 
 ```text

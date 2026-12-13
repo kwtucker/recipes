@@ -5,6 +5,18 @@ English | [Español](README-spanish.md)
 The collection of recipes made up of a hodgepodge of disparate elements or ingredients.
 Every recipe is plain Markdown written to be read on GitHub — no build step, no app.
 
+## Recipes
+
+| Recipe | What it is |
+| --- | --- |
+| [Aileen's Hummus](recipes/aileen-hummus/recipe.md) | Smooth hummus with tahini, lemon, garlic, and paprika. |
+| [Alicia's Banana Bread](recipes/alicia-banana-bread/recipe-english.md) | Banana bread with cinnamon and nutmeg. |
+| [Butternut Squash Stuffed Shells](recipes/butternut-squash-stuffed-shells/recipe.md) | Jumbo shells with roasted squash, ricotta, and Parmesan cream sauce. |
+| [Carne Asada](recipes/carne-asada/recipe.md) | Grilled steak with cilantro-lime rice, pineapple pico, and guacamole. |
+| [Friyay Pizza](recipes/friyay-pizza/recipe.md) | Hand-mixed dough for one 12-inch pizza. |
+| [Taco Casserole](recipes/taco-casserole/recipe.md) | Chicken, peppers, and black beans with tortilla chips and cheese. |
+| [Tater Brick Bites](recipes/tater-brick-bites/recipe.md) | Crispy cross-hatched potatoes with Cajun butter and a tangy sauce. |
+
 ## Layout
 
 ```text
