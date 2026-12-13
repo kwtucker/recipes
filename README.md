@@ -1,5 +1,7 @@
 # Recipes
 
+English | [Español](README-spanish.md)
+
 The collection of recipes made up of a hodgepodge of disparate elements or ingredients.
 Every recipe is plain Markdown written to be read on GitHub — no build step, no app.
 
@@ -10,10 +12,10 @@ recipes/
   recipe-name/
     recipe.md            # original language
     recipe-english.md    # optional translation (or recipe-spanish.md)
-    images/            # optional photos
+    images/              # optional photos
 templates/
-  recipe.md            # start here for English
-  recipe-spanish.md    # start here for Spanish
+  recipe.md              # start here for English
+  recipe-spanish.md      # start here for Spanish
 ```
 
 ## Adding a recipe

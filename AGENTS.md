@@ -42,3 +42,6 @@ English files use `Ingredients`, `Instructions`, `Ingredient | Amount | Prep`,
 `Time`, and `Yield`. Start a Spanish-language recipe from
 `templates/recipe-spanish.md`.
 
+The root README follows the same pattern: `README.md` with `README-spanish.md`
+beside it, each linking to the other at the top.
+
